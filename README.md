@@ -6,7 +6,7 @@ Ligatrix designs and builds custom internal systems for companies: operations po
 integrations between the software you already use, and client portals. When the work is done, the code, the documentation and every
 access move to you.
 
-[Book a 30-minute call](https://ligatrix.com/contact/sales) · [ligatrix.com](https://ligatrix.com) · info@ligatrix.com
+[Book a 30-minute call](https://ligatrix.com/contact) · [ligatrix.com](https://ligatrix.com) · info@ligatrix.com
 
 ## What we build
 
@@ -22,23 +22,23 @@ Every system we build ends with a complete handover, so you are never locked in:
 
 | You receive | Where to see an example |
 |---|---|
-| The repository, in your own GitHub, with its full history | [ligatrix-demo-portal](https://github.com/Ligatrix/ligatrix-demo-portal) |
-| Architecture notes and decision records | [handover example: architecture](https://github.com/Ligatrix/ligatrix-handover-kit/tree/main/examples/corvane-portal) |
-| A runbook: start, deploy, back up, restore, rotate keys | [handover example: runbook](https://github.com/Ligatrix/ligatrix-handover-kit/tree/main/examples/corvane-portal) |
-| Deployment files for your own infrastructure | [ligatrix-deploy](https://github.com/Ligatrix/ligatrix-deploy) |
+| The code, with the commands that run it and test it | [the worked example's code](https://github.com/ligatrix-com/ligatrix-handover/tree/main/examples/corvane-order-desk/code) |
+| Architecture notes | [architecture](https://github.com/ligatrix-com/ligatrix-handover/blob/main/examples/corvane-order-desk/docs/architecture.md) |
+| Your data, exported and restored in a drill | [the worked example's data](https://github.com/ligatrix-com/ligatrix-handover/tree/main/examples/corvane-order-desk/data) |
+| Backups proven by a real restore, on your own infrastructure | [ligatrix-infra](https://github.com/ligatrix-com/ligatrix-infra) |
 | The test suite, running in CI on every change | every repository below |
-| An access-transfer checklist: accounts, DNS, secrets, admins | [ligatrix-handover-kit](https://github.com/Ligatrix/ligatrix-handover-kit) |
+| An access-transfer list: accounts, secrets, admins | [access transfer](https://github.com/ligatrix-com/ligatrix-handover/blob/main/examples/corvane-order-desk/docs/access-transfer.md) |
 
 ## Start here
 
 | Repository | What it is |
 |---|---|
-| [ligatrix-demo-portal](https://github.com/Ligatrix/ligatrix-demo-portal) | A working operations portal for a fictional distributor: intake, approvals, workflow states, activity log, dashboard, handover export. Runs with `npm start`. |
-| [ligatrix-handover-kit](https://github.com/Ligatrix/ligatrix-handover-kit) | The handover package a client receives, with a CLI that creates and checks it, and a complete worked example. |
-| [ligatrix-components](https://github.com/Ligatrix/ligatrix-components) | A framework-free, accessible component kit for internal tools and dashboards, with design tokens and a one-page gallery. |
-| [ligatrix-connectors](https://github.com/Ligatrix/ligatrix-connectors) | Adapters that bring webhooks, CRM, helpdesk, GitHub and CSV events into one validated shape, with signature checks and deduplication. |
-| [ligatrix-deploy](https://github.com/Ligatrix/ligatrix-deploy) | How we ship: a hardened container, PostgreSQL, nginx with security headers, backups and restores, all checked in CI. |
-| [ligatrix-secret-scan](https://github.com/Ligatrix/ligatrix-secret-scan) | A command-line scanner that keeps credentials out of repositories, with SARIF output for code scanning. |
+| [ligatrix-handover](https://github.com/ligatrix-com/ligatrix-handover) | Hand over a system: code, data, runbooks and a restore drill, every file checked by checksum. |
+| [ligatrix-ledger](https://github.com/ligatrix-com/ligatrix-ledger) | Double-entry ledger: exact to the cent, append-only, with period close and reports that tie. |
+| [ligatrix-invoicing](https://github.com/ligatrix-com/ligatrix-invoicing) | Invoices with gap-free numbering, tax, PDFs and reminders, posted straight to the ledger. |
+| [ligatrix-portal](https://github.com/ligatrix-com/ligatrix-portal) | A working operations portal: request intake, approvals, audit trail and handover export. |
+| [ligatrix-integrations](https://github.com/ligatrix-com/ligatrix-integrations) | Webhooks, CRM and helpdesk events in one validated shape: signed, deduped and retried. |
+| [ligatrix-infra](https://github.com/ligatrix-com/ligatrix-infra) | Hardened container, PostgreSQL and nginx, with nightly backups proven by a real restore. |
 
 ## How we work
 
@@ -51,4 +51,4 @@ Every repository here is MIT-licensed. Issues and pull requests are welcome.
 
 ---
 
-**Have a system you need built?** [Book a 30-minute call](https://ligatrix.com/contact/sales). Security reports: info@ligatrix.com.
+**Have a system you need built?** [Book a 30-minute call](https://ligatrix.com/contact). Security reports: info@ligatrix.com.
